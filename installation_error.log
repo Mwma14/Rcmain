@@ -1,0 +1,2 @@
+Failed to install dependencies:
+ERROR: Invalid requirement: 'pip install pysocks' (from line 14 of requirements.txt)
